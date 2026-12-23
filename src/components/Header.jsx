@@ -4,7 +4,7 @@ export default function Header() {
   return (
     <header>
       <a className="brand" href={home}>
-        VISTA<span>FASHIONS</span>
+        <img src="/images/vista-logo-white.png" alt="Vista Fashions" />
       </a>
       <nav>
         <a href={home + "#collection"}>Window blinds</a>

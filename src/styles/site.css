@@ -6,10 +6,10 @@ html {
 }
 body {
   margin: 0;
-  background: #f8f7f2;
+  background: #ffffff;
   color: #262a23;
   font:
-    15px Arial,
+    15px Inter, Arial,
     sans-serif;
 }
 a {
@@ -38,24 +38,17 @@ nav {
   align-items: center;
 }
 header {
-  background: #f8f7f2;
+  background: #0185cd;
+  color: #ffffff;
   height: 80px;
   padding: 0 5%;
   gap: 7%;
   border-bottom: 1px solid #deded5;
 }
-.brand {
-  font:
-    34px/0.9 Georgia,
-    serif;
-  letter-spacing: -2px;
-  text-align: center;
-}
-.brand span {
+.brand img {
   display: block;
-  font: 8px Arial;
-  letter-spacing: 3.4px;
-  margin: 4px 0 0 3px;
+  width: 108px;
+  height: auto;
 }
 nav {
   gap: 32px;
@@ -75,7 +68,7 @@ nav {
 }
 .consult,
 .darkButton {
-  background: #313e31;
+  background: #e6007e;
   color: white;
 }
 .consult {
@@ -110,7 +103,7 @@ nav {
   font-size: clamp(64px, 6.8vw, 112px);
 }
 .hero h1 em {
-  color: #4d644e;
+  color: #ffffff;
 }
 small {
   font-size: 10px;
@@ -121,8 +114,8 @@ h1,
 h2,
 h3,
 footer span {
-  font-family: Georgia, "Times New Roman", serif;
-  font-weight: 400;
+  font-family: Inter, Arial, sans-serif;
+  font-weight: 600;
   margin: 0;
 }
 h1 {
@@ -140,7 +133,7 @@ em {
   line-height: 1.6;
 }
 .lightButton {
-  background: #2e4435;
+  background: #e6007e;
   color: white;
 }
 .slideControls {
@@ -236,12 +229,15 @@ p {
 .film h2 {
   margin: 16px 0;
 }
+.film h2 {
+  color: #0185cd;
+}
 .darkButton {
   margin: 8px 0 20px;
 }
 footer {
   padding: 30px 5%;
-  background: #29362b;
+  background: #0185cd;
   color: white;
   justify-content: space-between;
 }
@@ -415,12 +411,12 @@ a:hover {
 @keyframes turnPhoto{from{transform:rotateY(-12deg) scale(.97);opacity:.65}}
 .guide{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:start}
 .guide h2,.values h2{margin-top:12px}.guide p:first-child{margin-top:0}.guide p,.entries p,.card p{font-size:16px}
-.benefits{background:#e6ece1}.benefits h2,.values h2{font-size:clamp(38px,4.5vw,64px)}
+.benefits{background:#0185cd;color:#ffffff}.benefits p{color:#ffffff}.benefits h2,.values h2{font-size:clamp(38px,4.5vw,64px)}
 .entries{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:36px}
 .entries article{border-top:1px solid #9da895;padding:18px 0 0}
 .entries h3{font-size:28px}.values .entries{grid-template-columns:repeat(3,1fr)}.consultation{background:#dce2d5}
 .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 32px}.card img{aspect-ratio:1.65}.card p{max-width:60ch}
-.directory{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:40px;align-items:start;padding:52px 5%}.directory a{display:block;margin-top:12px}.directory p,.directory address{color:#d0d8cb}.directory address{margin-top:14px;font-size:13px;line-height:1.6;font-style:normal}
+.directory{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:40px;align-items:start;padding:52px 5%}.directory a{display:block;margin-top:12px}.directory p,.directory address{color:#ffffff}.directory address{margin-top:14px;font-size:13px;line-height:1.6;font-style:normal}.directory a:hover{color:#e6007e}.directory strong{font-family:Inter,Arial,sans-serif}
 @media(max-width:800px){.entries,.values .entries,.directory{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:620px){.guide,.grid{grid-template-columns:1fr}.guide{gap:20px}.entries,.values .entries{grid-template-columns:1fr;gap:12px}.directory{gap:28px 16px}.directory>div:first-child{grid-column:1/-1}.card h3{font-size:28px}.heroCopy{order:-1}}
 @media(prefers-reduced-motion:reduce){.shutters{display:none}.tiltPhoto img,.product .tiltPhoto img{transform:none;transition:none;animation:none}}
@@ -449,7 +445,7 @@ a:hover {
 @keyframes rotateSlice { from { transform: translateZ(-65px) rotateY(-86deg); filter: brightness(.45); } to { transform: none; filter: brightness(1); } }
 .stageCopy { position: relative; z-index: 2; width: min(100%, 720px); }
 .stageCopy h1 { font-size: clamp(64px,min(8vw,15svh),128px); line-height: .9; margin: 26px 0; }
-.stageCopy h1 em { color: #f5dfb2; }
+.stageCopy h1 em { color: #0185cd; }
 .stageCopy p { color: #fbf7ed; max-width: 39ch; font-size: 17px; }
 .stageCopy a { display: inline-flex; align-items:center; gap: 32px; padding: 12px 18px; background:#f6efdF; color:#283329; font-weight:600; }
 .roomPicker { position:absolute; bottom:28px; right:4%; display:flex; gap:6px; z-index:2; padding:6px; background:#18201be6; border:1px solid #f9f4df55; }
@@ -464,10 +460,10 @@ a:hover {
 .collectionPage .card img { aspect-ratio:1.45; }
 .collectionPage .card h3 { font-size:clamp(32px,3.5vw,56px); }
 .collectionPage .card div>span { display:grid; place-items:center; width:40px; height:40px; border-radius:50%; border:1px solid #939b87; transition:background .25s,color .25s; }
-.collectionPage .card:hover div>span { background:#2e4135; color:white; }
+.collectionPage .card:hover div>span { background:#0185cd; border-color:#0185cd; color:white; }
 .collectionPage .card:hover { text-decoration:none; }
-.collectionPage .benefits { background:#263b30; color:#fff7e7; }
-.collectionPage .benefits p { color:#dbe3d7; }
+.collectionPage .benefits { background:#0185cd; color:#ffffff; }
+.collectionPage .benefits p { color:#ffffff; }
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion:no-preference) {
     .collectionPage .card .tiltPhoto, .collectionPage .feature>img {
